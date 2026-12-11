@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ngo Duc Anh - Fullstack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050e1a"/>
+      <stop offset="0.6" stop-color="#0b1026"/>
+      <stop offset="1" stop-color="#1a0b2e"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#e879f9"/>
+      <stop offset="1" stop-color="#facc15"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.07"/>
+    </pattern>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#e879f9" fill-opacity="0.18"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="300" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .name { font: 900 82px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; letter-spacing: 6px; }
+    .mono { font: 600 15px 'Consolas', 'Menlo', 'Courier New', monospace; letter-spacing: 4px; }
+    .jp { font: 900 15px 'Yu Gothic', 'Meiryo', 'Noto Sans JP', sans-serif; letter-spacing: 3px; }
+    .scan { animation: scan 6s linear infinite; }
+    .flick { animation: flick 4s steps(1) infinite; }
+    .blink { animation: blink 1s steps(1) infinite; }
+    .pulse { animation: pulse 2.4s ease-in-out infinite; }
+    .run { stroke-dasharray: 60 1140; animation: run 3.2s linear infinite; }
+    .glitch1 { animation: g1 5s steps(1) infinite; }
+    .glitch2 { animation: g2 5s steps(1) infinite; }
+    @keyframes scan { from { transform: translateY(-40px); } to { transform: translateY(320px); } }
+    @keyframes flick { 0%, 100% { opacity: 1; } 92% { opacity: 0.35; } 94% { opacity: 1; } 96% { opacity: 0.5; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 50% { opacity: 0.35; } }
+    @keyframes run { from { stroke-dashoffset: 1200; } to { stroke-dashoffset: 0; } }
+    @keyframes g1 { 0%, 88%, 100% { transform: translate(0, 0); opacity: 0; } 89% { transform: translate(-6px, 2px); opacity: 0.8; } 91% { transform: translate(5px, -2px); opacity: 0.8; } 93% { opacity: 0; } }
+    @keyframes g2 { 0%, 88%, 100% { transform: translate(0, 0); opacity: 0; } 89% { transform: translate(6px, -2px); opacity: 0.8; } 91% { transform: translate(-5px, 2px); opacity: 0.8; } 93% { opacity: 0; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <!-- manga screentone corner -->
+    <path d="M1200 0 V300 H900 Z" fill="url(#dots)"/>
+    <!-- speed lines -->
+    <g stroke="#e879f9" stroke-opacity="0.12" stroke-width="2">
+      <line x1="880" y1="40" x2="1200" y2="10"/>
+      <line x1="900" y1="90" x2="1200" y2="80"/>
+      <line x1="860" y1="150" x2="1200" y2="150"/>
+      <line x1="900" y1="210" x2="1200" y2="220"/>
+      <line x1="880" y1="260" x2="1200" y2="290"/>
+    </g>
+
+    <!-- vertical katakana -->
+    <text x="1150" y="34" class="jp" fill="#e60012" fill-opacity="0.85" writing-mode="tb" glyph-orientation-vertical="0">ゴー・ドゥック・アイン</text>
+
+    <!-- header line -->
+    <text x="70" y="72" class="mono" fill="#22d3ee">&gt; HELLO_WORLD // I AM<tspan class="blink" fill="#e879f9"> _</tspan></text>
+
+    <!-- name with glitch layers -->
+    <g class="flick">
+      <text x="64" y="160" class="name glitch1" fill="#22d3ee" opacity="0">NGO DUC ANH</text>
+      <text x="64" y="160" class="name glitch2" fill="#e879f9" opacity="0">NGO DUC ANH</text>
+      <text x="64" y="160" class="name" fill="url(#neon)" filter="url(#glow)">NGO DUC ANH</text>
+    </g>
+
+    <!-- role -->
+    <text x="70" y="205" class="mono" fill="#e2e8f0">FULLSTACK DEVELOPER <tspan fill="#e879f9">·</tspan> FPT UNIVERSITY <tspan fill="#e879f9">·</tspan> HANOI</text>
+    <text x="70" y="236" class="mono" fill="#64748b" style="font-size:13px">REACT · NEXT.JS · THREE.JS · NODE.JS · NESTJS · POSTGRESQL</text>
+
+    <!-- status pill -->
+    <g transform="translate(70 252)">
+      <rect width="250" height="26" rx="2" fill="#a3e635" fill-opacity="0.08" stroke="#a3e635" stroke-opacity="0.6"/>
+      <circle cx="16" cy="13" r="4.5" fill="#a3e635" class="pulse"/>
+      <text x="30" y="18" class="mono" fill="#a3e635" style="font-size:12px;letter-spacing:3px">OPEN TO INTERNSHIPS</text>
+    </g>
+
+    <!-- signal trace -->
+    <path d="M0 288 H520 L540 276 L552 296 L566 262 L580 292 L594 284 H1200" fill="none" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1.5"/>
+    <path d="M0 288 H520 L540 276 L552 296 L566 262 L580 292 L594 284 H1200" fill="none" stroke="#e879f9" stroke-width="2.5" class="run" filter="url(#glow)"/>
+
+    <!-- scan line -->
+    <rect class="scan" x="0" y="0" width="1200" height="2" fill="#22d3ee" fill-opacity="0.35"/>
+
+    <!-- HUD corners -->
+    <path d="M20 50 V20 H50" fill="none" stroke="#22d3ee" stroke-width="2"/>
+    <path d="M1180 250 V280 H1150" fill="none" stroke="#e879f9" stroke-width="2"/>
+    <text x="1130" y="292" class="mono" fill="#475569" style="font-size:10px;letter-spacing:2px" text-anchor="end">v2.077 · TheDarkDuck</text>
+  </g>
+  <rect width="1199" height="299" x="0.5" y="0.5" rx="14" fill="none" stroke="#22d3ee" stroke-opacity="0.35"/>
+</svg>
