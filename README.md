@@ -111,13 +111,11 @@ looking_for: Internship / junior fullstack role
 
 ### `> cat ./achievements.log`
 
-| | |
-|---|---|
-| 🥈 | **2nd Runner-up** – Microsoft's AI4A Hackathon 2026 |
-| 🏅 | **Top 20** – TIMELESS JOURNEY 2026: Chạm Phách (NEU) |
-| 🏅 | **Top 8** – Startup Olympics 2025 (NEU) |
-| 🏅 | **Top 7** – CodeFest 2024 (JS Club, FPT University) |
-| 📜 | Coursera: Software Development Lifecycle · Web Design for Everybody · UX Research and Design · Project Management |
+- 🥈 **2nd Runner-up** – Microsoft's AI4A Hackathon 2026
+- 🏅 **Top 20** – TIMELESS JOURNEY 2026: Chạm Phách (NEU)
+- 🏅 **Top 8** – Startup Olympics 2025 (NEU)
+- 🏅 **Top 7** – CodeFest 2024 (JS Club, FPT University)
+- 📜 **Coursera** – Software Development Lifecycle · Web Design for Everybody · UX Research and Design · Project Management
 
 ### `> ./system_status`
 
