@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E879F9&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%E2%80%94+Web+%26+Mobile;React+%C2%B7+Next.js+%C2%B7+Three.js+%E2%86%92+Node.js+%C2%B7+NestJS;2nd+Runner-up+%E2%80%94+Microsoft+AI4A+Hackathon+2026;Open+to+internships+%26+junior+roles" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=E879F9&center=true&vCenter=true&width=640&lines=Fullstack+Developer+%E2%80%94+Web+%26+Mobile;React+%C2%B7+Next.js+%C2%B7+Three.js+%E2%86%92+Node.js+%C2%B7+NestJS;2nd+Runner-up+%E2%80%94+Microsoft+AI4A+Hackathon+2026;Clean+code+%C2%B7+Polished+UX+%C2%B7+Shipped+end+to+end" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -26,7 +26,6 @@ location:   Hanoi, Vietnam
 education:  Software Engineering @ FPT University (2023 – 2027)
 experience: Frontend Developer @ Vietnam Academy of Science and Technology (2025)
 languages:  Vietnamese (native) · English (IELTS 6.5) · Japanese (learning)
-looking_for: Internship / junior fullstack role
 ```
 
 ### `> ls ./tech-stack`

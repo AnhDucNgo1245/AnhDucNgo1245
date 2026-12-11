@@ -73,13 +73,6 @@
     <text x="70" y="205" class="mono" fill="#e2e8f0">FULLSTACK DEVELOPER <tspan fill="#e879f9">·</tspan> FPT UNIVERSITY <tspan fill="#e879f9">·</tspan> HANOI</text>
     <text x="70" y="236" class="mono" fill="#64748b" style="font-size:13px">REACT · NEXT.JS · THREE.JS · NODE.JS · NESTJS · POSTGRESQL</text>
 
-    <!-- status pill -->
-    <g transform="translate(70 252)">
-      <rect width="250" height="26" rx="2" fill="#a3e635" fill-opacity="0.08" stroke="#a3e635" stroke-opacity="0.6"/>
-      <circle cx="16" cy="13" r="4.5" fill="#a3e635" class="pulse"/>
-      <text x="30" y="18" class="mono" fill="#a3e635" style="font-size:12px;letter-spacing:3px">OPEN TO INTERNSHIPS</text>
-    </g>
-
     <!-- signal trace -->
     <path d="M0 288 H520 L540 276 L552 296 L566 262 L580 292 L594 284 H1200" fill="none" stroke="#22d3ee" stroke-opacity="0.18" stroke-width="1.5"/>
     <path d="M0 288 H520 L540 276 L552 296 L566 262 L580 292 L594 284 H1200" fill="none" stroke="#e879f9" stroke-width="2.5" class="run" filter="url(#glow)"/>
