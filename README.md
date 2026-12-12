@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://portfolio2-0-5m6x.vercel.app/">
+  <a href="https://thedarkduck.id.vn/">
     <img src="assets/banner.svg" width="100%" alt="Ngo Duc Anh - Fullstack Developer" />
   </a>
 </p>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio2-0-5m6x.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio" /></a>
+  <a href="https://thedarkduck.id.vn/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=22d3ee" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/duc-anh-ngo-48345937a/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
   <a href="mailto:ngoducanhzza@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=e879f9" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=AnhDucNgo1245&style=for-the-badge&color=e879f9&label=PROFILE+VIEWS" alt="Profile views" />
@@ -72,12 +72,12 @@ languages:  Vietnamese (native) · English (IELTS 6.5) · Japanese (learning)
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 <a href="https://portfolio2-0-5m6x.vercel.app/">TheDarkDuck Portfolio</a></h4>
+      <h4>🌐 <a href="https://thedarkduck.id.vn/">TheDarkDuck Portfolio</a></h4>
       Two complete themes (cyberpunk &amp; manga) and a real-time 3D mascot with custom GLSL shaders. 3D model optimized from 5.4 MB to 159 KB, runs at ~144 FPS.
       <br /><br />
       <code>React</code> <code>Three.js</code> <code>GLSL</code> <code>Framer Motion</code>
       <br /><br />
-      <a href="https://github.com/AnhDucNgo1245/Portfolio2.0">Code</a> · <a href="https://portfolio2-0-5m6x.vercel.app/">Live</a>
+      <a href="https://github.com/AnhDucNgo1245/Portfolio2.0">Code</a> · <a href="https://thedarkduck.id.vn/">Live</a>
     </td>
     <td width="50%" valign="top">
       <h4>🏪 <a href="https://dev.ikiot.io.vn">iKiot</a></h4>
